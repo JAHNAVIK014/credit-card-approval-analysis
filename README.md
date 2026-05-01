@@ -1,91 +1,102 @@
 # 💳 Credit Card Approval Analysis
 
-
 ## 📌 Project Overview
+This project focuses on building a **credit card approval decision system** using customer data.  
+A rule-based scoring model is used to classify customers as **Approved** or **Rejected**, and the results are visualized using an interactive **Power BI dashboard**.
 
-This project focuses on building a **credit card approval decision system** using customer data.
-A rule-based scoring model is developed to classify whether a customer should be **Approved or Rejected**, and the results are visualized using an interactive Power BI dashboard.
-
+---
 
 ## 🎯 Objective
+- Identify eligible customers for credit card approval  
+- Minimize financial risk by reducing incorrect approvals  
+- Analyze model performance using evaluation metrics  
 
-* Identify eligible customers for credit card approval
-* Minimize financial risk by avoiding incorrect approvals
-* Analyze model performance using key evaluation metrics
+---
 
+## 🛠️ Tools & Technologies
+- Python (Pandas, NumPy, Matplotlib)
+- Power BI
+- Excel / CSV Dataset
 
-## 🛠 Tools & Technologies
+---
 
-* **Python** (Pandas, NumPy,Matpoltlib)
-* **Power BI**
-* **Jupyter Notebook**
+## 📊 Project Workflow
+1. Data Collection (Raw Dataset)
+2. Data Cleaning & Preprocessing
+3. Feature Engineering (Net Capital, Risk, Score)
+4. Rule-Based Model Creation
+5. Model Evaluation (Accuracy, Precision, Recall, F1 Score)
+6. Dashboard Creation in Power BI
 
+---
 
-## ⚙️ Approach
+## 📈 Dashboard Highlights
+- Total Customers, Approved & Rejected Customers
+- Approval vs Rejection Rate
+- Approval Rate by Age Group & Education Level
+- Credit Risk Category Analysis
+- Confusion Matrix (Actual vs Predicted)
+- Performance Metrics:
+  - Accuracy: **71%**
+  - Precision: **44%**
+  - Recall: **71%**
+  - F1 Score: **55%**
 
-### 🔹 Data Processing
-
-* Cleaned and prepared dataset
-* Handled missing values and inconsistencies
-
-### 🔹 Model Development
-
-* Created a **rule-based scoring system (`final_score`)**
-* Defined approval logic:
-
-  * Score ≥ 4 → Approved
-  * Score < 4 → Rejected
-
-### 🔹 Prediction
-
-* Generated `predicted_approval` column
-* Compared predictions with actual values
-
-## 📊 Model Performance
-
-* **Accuracy:** 71%
-* **Precision:** 44%
-* **Recall:** 71%
-* **F1 Score:** 55%
-
+---
 
 ## 🔍 Key Insights
+- The model achieves **71% accuracy**, indicating moderate performance  
+- **High recall (71%)** → most eligible customers are correctly identified  
+- **Low precision (44%)** → some incorrect approvals (risk factor)  
+- Higher **false positives**, which may increase financial risk  
+- Certain age groups and education levels show higher approval rates  
 
-* The model achieves **moderate accuracy (71%)**, indicating reasonable overall performance.
-* **Recall is high (71%)**, meaning most eligible customers are correctly identified.
-* **Precision is low (44%)**, indicating a high number of **false approvals (risky customers)**.
-* A large number of **false positives** suggests increased financial risk.
+---
 
-👉 **Business Impact:**
-Improving precision is critical to reduce the risk of approving ineligible customers.
+## 📁 Project Structure
 
-## 📊 Dashboard Features
+credit-card-approval-analysis/
+│
+├── notebook/
+│ └── credit_card_analysis.ipynb
+│
+├── dashboard/
+│ └── credit_card_dashboard.pbix
+│
+├── data/
+│ ├── raw_data.csv
+│ └── cleaned_data.xls
+│
+├── images/
+│ └── dashboard.png
+│
+└── README.md
 
-* Customer overview (Total, Approved, Rejected)
-* Approval distribution analysis
-* Model performance metrics
-* Confusion matrix (Actual vs Predicted)
-* Error analysis (FP, FN, TP, TN)
-* Interactive filters for deeper insights
 
+---
 
+## 🖼️ Dashboard Preview
+![Dashboard](images/Dashboard.png)
 
-## 🚀 Future Improvements
+## 🚀 How to Use
 
-* Improve precision by refining scoring rules
-* Apply machine learning models (Logistic Regression, Decision Trees)
-* Implement **credit limit prediction**
-* Perform advanced feature engineering
+1. Open the notebook:
+   `notebook/credit_card_analysis.ipynb`  
+   Run all cells to reproduce the analysis and model.
 
+2. Open the dashboard:
+   `dashboard/credit_card_dashboard.pbix`  
+   Explore the interactive Power BI dashboard.
+
+3. Use filters (Age, Education, Credit Risk, Net Capital) to analyze approval patterns.
 
 ## 📌 Conclusion
+This project demonstrates how data analysis and simple modeling can be used to support **credit approval decisions** while highlighting the trade-off between **risk and accuracy**.
 
-This project demonstrates how data analysis and simple modeling techniques can be used to support **business decision-making in credit approval systems**.
-The dashboard provides clear insights into model performance and highlights areas for improvement.
+---
 
-
-## 📫 Connect with Me
-
- LinkedIn: linkedin.com/in/jahnavi-k-796050258 
+## 🙋‍♀️ Author
+**Jahnavi**  
+Aspiring Data Analyst  
 
 
